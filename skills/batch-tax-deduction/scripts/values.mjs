@@ -1,0 +1,27 @@
+import fs from 'node:fs/promises';
+import { Workbook, SpreadsheetFile } from '@oai/artifact-tool';
+
+const [input, output, preview] = process.argv.slice(2);
+if (!input || !output || !preview) throw new Error('Usage: values.mjs values.json values.xlsx preview.png');
+const data = JSON.parse(await fs.readFile(input, 'utf8'));
+const wb = Workbook.create();
+const sheet = wb.worksheets.add(data.sheet_name);
+sheet.getRange(`A1:I${data.values.length}`).values = data.values;
+sheet.getRange('E3:G'+data.values.length).setNumberFormat('#,##0.00');
+sheet.getRange('A:A').format.columnWidth = 7;
+sheet.getRange('B:B').format.columnWidth = 34;
+sheet.getRange('C:C').format.columnWidth = 52;
+sheet.getRange('D:D').format.columnWidth = 27;
+sheet.getRange('E:G').format.columnWidth = 23;
+sheet.getRange('H:H').format.columnWidth = 20;
+sheet.getRange('I:I').format.columnWidth = 62;
+sheet.getRange(`A1:I${data.values.length}`).format.font = {name:'Arial',size:10};
+sheet.getRange('A1:I1').merge();
+sheet.getRange('A1').format.font.bold=true;
+sheet.getRange('A2:I2').format.font.bold=true;
+sheet.getRange(`A1:I${data.values.length}`).format.rowHeight=25;
+wb.recalculate();
+console.log((await wb.inspect({kind:'table',range:`${data.sheet_name}!A1:I5`,include:'values',maxChars:1800})).ndjson);
+const image=await wb.render({sheetName:data.sheet_name,range:`A1:I${data.values.length}`,scale:1,format:'png'});
+await fs.writeFile(preview,new Uint8Array(await image.arrayBuffer()));
+await (await SpreadsheetFile.exportXlsx(wb)).save(output);

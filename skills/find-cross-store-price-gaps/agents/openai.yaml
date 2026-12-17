@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨门店同品项价差明细"
+  short_description: "过滤零价，逐条展示跨门店同名品项最大价差，按参考样式新增结果表"
+  default_prompt: "使用 $find-cross-store-price-gaps 过滤成本单价为0的记录，按逐条门店对照样式筛选同名品项价差5%以上并新增sheet。"

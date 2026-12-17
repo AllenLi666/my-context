@@ -1,0 +1,4 @@
+interface:
+  display_name: "美发朋友圈视频生成"
+  short_description: "识别剪前剪中剪后素材并生成真实竖屏朋友圈案例视频"
+  default_prompt: "使用 $make-hair-salon-video 检查这个顾客素材文件夹，并制作一条15秒朋友圈案例视频。"

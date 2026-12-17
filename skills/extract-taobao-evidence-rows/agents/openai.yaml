@@ -1,0 +1,4 @@
+interface:
+  display_name: "淘宝图证识别成行"
+  short_description: "从多类型订单图证识别并生成完整表格行"
+  default_prompt: "使用 $extract-taobao-evidence-rows 从 Excel 图证图片识别淘宝订单信息，并生成完整数据行。"

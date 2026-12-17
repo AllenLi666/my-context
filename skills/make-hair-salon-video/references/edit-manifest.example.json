@@ -1,0 +1,48 @@
+{
+  "title": "单人美发案例",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "transition": 0.35,
+  "music": {
+    "path": "",
+    "volume": 0.32,
+    "start": 0
+  },
+  "clips": [
+    {
+      "path": "/绝对路径/门店封面.jpg",
+      "type": "cover",
+      "start": 0,
+      "duration": 1.2,
+      "fit": "crop"
+    },
+    {
+      "path": "/绝对路径/剪前.mp4",
+      "type": "before",
+      "start": 2.5,
+      "duration": 2.5,
+      "fit": "crop"
+    },
+    {
+      "path": "/绝对路径/剪中.mp4",
+      "type": "process",
+      "start": 5.0,
+      "duration": 3.0,
+      "fit": "crop"
+    },
+    {
+      "path": "/绝对路径/剪后.mp4",
+      "type": "after-front",
+      "start": 1.0,
+      "duration": 3.5,
+      "fit": "crop"
+    }
+  ],
+  "captions": [
+    {"start": 0.2, "end": 1.1, "text": "GANO HAIR"},
+    {"start": 1.2, "end": 3.7, "text": "根据脸型调整轮廓"},
+    {"start": 3.7, "end": 6.7, "text": "控制层次与发尾重量"},
+    {"start": 6.7, "end": 9.8, "text": "自然利落，方便打理"}
+  ]
+}

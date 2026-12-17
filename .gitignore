@@ -1,0 +1,28 @@
+# 系统与缓存
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+# 敏感信息：一律不提交
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa*
+*secret*.*
+!scripts/check-secrets.sh
+*.token
+token*.json
+*credential*.json
+cookies*.txt
+# 原件与大文件：只在本地或 OSS 保存
+*.pptx
+*.docx
+*.pdf
+*.zip
+*.db
+*.sqlite
+*.jsonl
+# 例外：Skill 自带的模板
+!skills/**/assets/*.xlsx

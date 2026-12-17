@@ -1,0 +1,4 @@
+interface:
+  display_name: "识别发票字段"
+  short_description: "识别发票PDF并导出购买方销售方金额"
+  default_prompt: "使用 $extract-invoice-fields 识别发票 PDF，并导出购买方、销售方和总金额 Excel 表。"

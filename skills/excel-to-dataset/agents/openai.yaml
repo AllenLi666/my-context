@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel 生成数据集结构"
+  short_description: "结合前端截图与指标定义设计报表数据集，保留字段来源并识别口径冲突"
+  default_prompt: "请使用 $excel-to-dataset，根据这个 Excel 的前端样式和指标定义生成数据集结构，并列出待确认的口径。"

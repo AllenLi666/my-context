@@ -1,0 +1,4 @@
+interface:
+  display_name: "批量采集门店税额"
+  short_description: "按税号逐户登录电子税务局，核对全量发票、保存截图并输出月份汇总表"
+  default_prompt: "使用 $batch-tax-deduction 按门店税号批量采集本月抵扣勾选税额，保留网站原图并按模板生成月份工作表。"

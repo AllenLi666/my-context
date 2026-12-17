@@ -1,0 +1,1 @@
+prefix_rule(pattern=["/bin/zsh", "-lc", "pip3 install py-clob-client 2>&1"], decision="allow")

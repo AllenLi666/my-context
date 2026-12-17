@@ -1,0 +1,4 @@
+interface:
+  display_name: "发色质感展示视频"
+  short_description: "按照参考风格制作真实发色与顺滑质感的竖屏近景展示视频"
+  default_prompt: "使用 $make-hair-color-showcase 将这段真实顾客素材制作成发色质感展示视频。"

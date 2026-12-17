@@ -1,0 +1,4 @@
+interface:
+  display_name: "按门店拆分工作表"
+  short_description: "按门店拆分 Excel 数据源为独立工作表"
+  default_prompt: "使用 $split-store-sheets 把 Excel 第一个数据源 sheet 按门店拆成独立工作表。"
