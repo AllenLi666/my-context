@@ -13,6 +13,7 @@
 | `make-hair-salon-video` | 用美发门店素材做 15/30 秒 9:16 朋友圈案例视频 |
 | `split-store-sheets` | Excel 按门店拆分成多个工作表 |
 | `tcsl-business-report` | 天财商龙后台查询并导出营业情况明细 |
+| `update-memory` | 把工作结论更新到 my-context 记忆仓库，确认后提交推送（说“更新记忆”触发） |
 | `video-to-dish-standard` | 根据菜品制作视频整理菜品量化与制作标准（业务核对稿） |
 
 ## 注意

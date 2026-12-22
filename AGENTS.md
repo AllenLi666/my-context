@@ -37,7 +37,8 @@
 
 ## 更新这个仓库
 
-完成重要事情后，把结论（不是过程）更新到对应文件，并在 `~/my-context/logs/` 当月文件里加一行。改完提醒我提交：
+用户说“更新记忆”时，按 `~/my-context/skills/update-memory/SKILL.md` 的流程执行。
+完成重要事情后，把结论（不是过程）更新到对应文件，并在 `~/my-context/logs/` 当月文件里加一行。改完给我看改动，确认后提交：
 
 ```bash
 cd ~/my-context && git add -A && git commit -m "更新：<内容>" && git push
