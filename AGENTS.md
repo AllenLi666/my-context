@@ -17,6 +17,7 @@
 | 票据识别平台 receipt-platform | `~/my-context/projects/receipt-platform.md` |
 | 电子税务局、抵扣采集、多主体 | `~/my-context/projects/tax-efiling.md` |
 | 天财商龙、美团、大众点评、菜品视频 | `~/my-context/projects/store-data-and-ops.md` |
+| 濮阳寒假 AI 导演课 / AI 影视漫剧试点 | `~/my-context/projects/puyang-ai-director-course.md` |
 | 光之流明 / Lumen / FDE / 公司登记 | `~/my-context/projects/lumen.md` |
 | Mac、服务器、网络、Git、AI 工具 | `~/my-context/projects/tech-and-devices.md` |
 | 可复用流程（Skills） | `~/my-context/skills/README.md` |
